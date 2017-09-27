@@ -1,22 +1,22 @@
-Personal Roles:  
+# Personel Roles
   
-Alex Perri  
+**Alex Perri**  
 Console  
 REPL implementation  
   
-Angus Lam  
+**Angus Lam**  
 Code-To-Visual Module  
 Visualizer  
   
-Greg Bunyea  
+**Greg Bunyea**  
 Tooling  
 Continuous Integration  
 Deployment and Scaling  
   
-Noah Poczciwinski  
+**Noah Poczciwinski**  
 Code Editor  
 Support Visualizer and Code-To-Visual Module  
   
-Zach Moore  
+**Zach Moore**  
 Executor  
 Backend Analysis of User Input Code  
