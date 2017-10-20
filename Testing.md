@@ -11,3 +11,5 @@ stmts | branch | funcs | lines
 23% | 25% | 19% | 27% 
 
 All of which are from `evaluate()`. Test coverage is printed at the end of running `jest`
+
+@gjbunyea is incharge of testing this project. Include him in any relevant discussion.
