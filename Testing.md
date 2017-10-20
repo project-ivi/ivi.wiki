@@ -12,4 +12,4 @@ stmts | branch | funcs | lines
 
 All of which are from `evaluate()`. Test coverage is printed at the end of running `jest`
 
-@gjbunyea is incharge of testing this project. Include him in any relevant discussion.
+@gjbunyea is in-charge of testing this project. Include him in any relevant discussion.
