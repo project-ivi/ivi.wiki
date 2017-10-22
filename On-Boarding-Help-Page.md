@@ -1,3 +1,3 @@
-Please refer [here](https://github.com/project-ivi/ivi/tree/develop/.github) for pull request templates and other collaboration information  
-# Test  
-test  test
+Please refer [here](https://github.com/project-ivi/ivi/tree/develop/.github) for pull request templates and other collaboration information.  
+You may create a new branch off of develop to work on the issue assigned to you.  
+# Project Outline  
