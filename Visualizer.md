@@ -18,7 +18,6 @@ It will export a div of the visually represented variables.
   
 `const Visualizer = () =>`
     Creates the `div` which will hold the p5 canvas containing the visually represented variables. `Card` is an aspect of 
-    react which we are using to build the front end of the project. The card will hold our visualization canvas. 
-
+    react which we are using to build the front end of the project. The card will hold our visualization canvas.
     `<P5Wrapper sketch={ Sketch } />` creates the p5 canvas instance and assigns the visualization created in Sketch to 
     fill it.  
