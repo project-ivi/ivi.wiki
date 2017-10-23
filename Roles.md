@@ -9,9 +9,9 @@ Code-To-Visual Module
 Visualizer  
   
 **Greg Bunyea**  
-Tooling  
+Testing
 Continuous Integration  
-Deployment and Scaling  
+Deployment
   
 **Noah Poczciwinski**  
 Code Editor  
