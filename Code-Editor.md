@@ -9,4 +9,4 @@ The actual functionality of the Code Editor component is provided by [Ace Editor
 
 `handleCodeChange` : The function that is called whenever the text value of the Ace editor changes. This function is originally defined in `view/index.js`. It sets the `code` attribute of the state of the `Interpreter` component in `view/index.js` to reflect the most up-to-date contents of the Code Editor.
 
-`code` : This is the value of the `code` attribute of the `Interpreter` component.
+`code` : This is the value of the `code` attribute of the `Interpreter` component. The contents of the Ace editor are set to this prop. It is done this way to ensure that the contents of the Code Editor are properly synchronized with the code that will be sent over to the interpreter upon execution.
