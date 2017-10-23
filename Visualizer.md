@@ -28,6 +28,6 @@ It will export a div of the visually represented variables.
 This takes in a step generated from `interpreter/executor/interpret.js` and updates the state dictionary based on that step. Other files will import this one when instances of state are needed.  
 `state` holds the current state. This information is received from `interpret.js` which goes through the users code and parses it.  
 `getSketchState()` returns the current state.  
-`putInterpreterStep(step)` s  
+`putInterpreterStep(step)` disregards blank lines in the user's code and adds variable declarations/instantiations to the state.   
 `clearSketchState()` will erase the current state.
  
