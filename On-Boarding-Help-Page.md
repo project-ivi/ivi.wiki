@@ -6,5 +6,6 @@ You may create a new branch off of develop to work on the issue assigned to you.
 [Navigation Bar](https://github.com/project-ivi/ivi/wiki/Navigation-Bar)  
 [Visualizer](https://github.com/project-ivi/ivi/wiki/Visualizer)  
 [Console](https://github.com/project-ivi/ivi/wiki/Console)  
+[Code Editor](https://github.com/project-ivi/ivi/wiki/Code-Editor)  
 
 
