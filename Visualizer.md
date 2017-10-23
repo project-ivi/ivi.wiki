@@ -9,3 +9,7 @@ This imports p5.js into the project. p5 is a drawing library which we are using 
 The file exports `export default class P5Wrapper extends React.Component` which will allow us to import P5Wrapper into other files and allow for p5 compatibility throughout the project.  
 
 ### sketch  
+This is the file that deals with the rendering of variable visualization using p5.  
+
+### index.js  
+This takes the 
