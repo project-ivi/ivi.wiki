@@ -4,5 +4,6 @@ You may create a new branch off of develop to work on the issue assigned to you.
 [Interpreter](https://github.com/project-ivi/ivi/wiki/Interpreter-Basic-Design)  
 [Navigation Bar](https://github.com/project-ivi/ivi/wiki/Navigation-Bar)  
 [Visualizer](https://github.com/project-ivi/ivi/wiki/Visualizer)  
+[Console](https://github.com/project-ivi/ivi/wiki/Console)  
 
 
