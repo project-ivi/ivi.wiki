@@ -12,5 +12,6 @@ The file exports `export default class P5Wrapper extends React.Component` which 
 This is the file that deals with the rendering of variable visualization using p5.  
 
 ### index.js  
-This file creates p5 compatibility: `import P5Wrapper from './p5_wrapper'  
-and also takes in the visually represented variables created in sketch: `import Sketch from './sketch'  
+This file creates p5 compatibility: `import P5Wrapper from './p5_wrapper'`  
+and also takes in the visually represented variables created in sketch: `import Sketch from './sketch'`  
+ 
