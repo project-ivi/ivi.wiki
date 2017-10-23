@@ -21,3 +21,6 @@ It will export a div of the visually represented variables.
     react which we are using to build the front end of the project. The card will hold our visualization canvas.
     `<P5Wrapper sketch={ Sketch } />` creates the p5 canvas instance and assigns the visualization created in Sketch to 
     fill it.  
+  
+### state.js  
+ 
