@@ -1,3 +1,5 @@
+The visualizer is the component which takes in information from `interpret.js` and outputs a canvas showing the current variables created. In the future we will be implementing other aspects to visualize.  
+  
 Visualizer contains:  
 * p5_wrapper  
 * sketch  
@@ -26,6 +28,6 @@ It will export a div of the visually represented variables.
 This takes in a step generated from `interpreter/executor/interpret.js` and updates the state dictionary based on that step. Other files will import this one when instances of state are needed.  
 `state` holds the current state. This information is received from `interpret.js` which goes through the users code and parses it.  
 `getSketchState()` returns the current state.  
-`putInterpreterStep(step)` 
+`putInterpreterStep(step)` s  
 `clearSketchState()` will erase the current state.
  
