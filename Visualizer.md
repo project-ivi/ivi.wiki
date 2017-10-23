@@ -1,4 +1,4 @@
-The visualizer is the component which takes in information from `interpret.js` and outputs a canvas showing the current variables created. In the future we will be implementing other aspects to visualize.  
+The visualizer is the component which takes in information from `interpret.js` and outputs a canvas showing pictures of the current variables created. In the future we will be implementing other aspects to visualize.  
   
 Visualizer contains:  
 * p5_wrapper  
