@@ -6,11 +6,18 @@ Visualizer contains:
 
 ### p5_wrapper  
 This imports p5.js into the project. p5 is a drawing library which we are using to visualize variables for our project. You can check out more information about p5 [here](https://p5js.org/).  
-The file exports `export default class P5Wrapper extends React.Component` which will allow us to import P5Wrapper into other files and allow for p5 compatibility throughout the project.  
-
+The file exports `export default class P5Wrapper extends React.Component` which will create a p5 canvas and allow for p5 use in the visualizer. This will mainly be used in index.js.  
+  
 ### sketch  
 This is the file that deals with the rendering of variable visualization using p5.  
-
+  
 ### index.js  
 This file allows for p5 compatibility: `import P5Wrapper from './p5_wrapper'`  
-it also takes in the visually represented variables created in sketch: `import Sketch from './sketch'`  
+It also takes in the visually represented variables created in sketch: `import Sketch from './sketch'`  
+It will export a div of the visually represented variables.  
+  
+`const Visualizer = () =>`
+    Creates the `div` which will hold the p5 canvas containing the visually represented variables. `Card` is an aspect of 
+    react which we are using to build the front end of the project. The card will hold our visualization canvas. 
+    `<P5Wrapper sketch={ Sketch } />` creates the p5 canvas instance and assigns the visualization created in Sketch to 
+    fill it.  
